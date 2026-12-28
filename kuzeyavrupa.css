@@ -185,12 +185,11 @@
 /* --- Footer Navigation --- */
 .page-navigation {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     max-width: 1000px;
     margin: 80px auto 0;
     padding: 0 20px 40px;
-    padding-left: calc(120px + 40px + 20px);
 }
 
 .nav-button {
@@ -212,14 +211,9 @@
 }
 
 .nav-button::before {
-    content: '→';
+    content: '←';
     font-size: 16px;
     transition: transform 0.3s ease;
-}
-
-.nav-button:first-child::before {
-    content: '←';
-    order: -1;
 }
 
 .nav-button::after {
@@ -235,10 +229,6 @@
 }
 
 .nav-button:hover::before {
-    transform: translateX(4px);
-}
-
-.nav-button:first-child:hover::before {
     transform: translateX(-4px);
 }
 
@@ -350,7 +340,7 @@
     .page-navigation {
         padding: 30px 16px;
         margin-top: 40px;
-        justify-content: space-between;
+        justify-content: center;
     }
 
     .nav-button {
